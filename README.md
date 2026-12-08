@@ -1,5 +1,7 @@
 # Student Performance Classifier
 
+**English** | [Русский](README.ru.md)
+
 A clean, reproducible machine-learning pipeline that predicts a student's **GPA class** — Low
 (`GPA ≤ 2.5`), Medium (`2.5 < GPA ≤ 3.5`), High (`GPA > 3.5`) — from study habits, and then does the
 part most projects skip: a disciplined look at *which* class the model gets wrong and *why*.
